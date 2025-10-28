@@ -1,4 +1,3 @@
-/* ===== Global ===== */
 * {
   margin: 0;
   padding: 0;
@@ -15,7 +14,6 @@ body {
   padding: 2rem;
 }
 
-/* ===== Header ===== */
 header {
   text-align: center;
   background: linear-gradient(135deg, #e6eeff, #f4f7ff);
@@ -48,7 +46,6 @@ header h2 {
   margin-top: 0.5rem;
 }
 
-/* ===== Section Layout ===== */
 main section {
   background-color: #fff;
   border-radius: 12px;
@@ -72,13 +69,11 @@ section h2 {
   margin-bottom: 1.2rem;
 }
 
-/* ===== About ===== */
 #about p {
   font-size: 1rem;
   color: #333;
 }
 
-/* ===== Experience ===== */
 .job {
   background-color: #f8faff;
   border: 1px solid #e4e9f2;
@@ -109,7 +104,6 @@ section h2 {
   color: #444;
 }
 
-/* ===== Clubs ===== */
 .activities {
   background-color: #fdfdff;
   border: 1px solid #e6e8f3;
@@ -128,7 +122,6 @@ section h2 {
   margin-bottom: 0.4rem;
 }
 
-/* ===== Contact ===== */
 #contact {
   text-align: center;
 }
@@ -145,7 +138,6 @@ section h2 {
   text-decoration: underline;
 }
 
-/* ===== Footer ===== */
 footer {
   text-align: center;
   color: #777;
