@@ -1,0 +1,154 @@
+/* ===== Global ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f8fa;
+  color: #1a1a1a;
+  line-height: 1.7;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #e6eeff, #f4f7ff);
+  padding: 3rem 1.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2.5rem;
+}
+
+header .headshot {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1c2755;
+}
+
+header h2 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #3e4c75;
+  margin-top: 0.5rem;
+}
+
+/* ===== Section Layout ===== */
+main section {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+  padding: 2rem 2.5rem;
+  margin-bottom: 2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+main section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  font-size: 1.4rem;
+  color: #1c2755;
+  font-weight: 600;
+  border-left: 4px solid #6e8efb;
+  padding-left: 0.6rem;
+  margin-bottom: 1.2rem;
+}
+
+/* ===== About ===== */
+#about p {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ===== Experience ===== */
+.job {
+  background-color: #f8faff;
+  border: 1px solid #e4e9f2;
+  border-radius: 10px;
+  padding: 1.3rem 1.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.job h3 {
+  color: #2a3577;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.job em {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.job ul {
+  margin-top: 0.7rem;
+  margin-left: 1.2rem;
+}
+
+.job li {
+  margin-bottom: 0.4rem;
+  color: #444;
+}
+
+/* ===== Clubs ===== */
+.activities {
+  background-color: #fdfdff;
+  border: 1px solid #e6e8f3;
+  border-radius: 10px;
+  padding: 1.3rem 1.6rem;
+}
+
+.activities h3 {
+  color: #2a3577;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.activities li {
+  margin-bottom: 0.4rem;
+}
+
+/* ===== Contact ===== */
+#contact {
+  text-align: center;
+}
+
+#contact a {
+  color: #6e8efb;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+#contact a:hover {
+  color: #506be8;
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
